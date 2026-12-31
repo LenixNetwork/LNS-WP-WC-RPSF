@@ -1,8 +1,12 @@
 # LENIX Related Products Stock Filter
 
-[![PHP CLI 8.2.37](https://img.shields.io/badge/PHP_CLI-8.2.37-tested-success)](https://www.php.net/)
-[![WooCommerce 11.3.2](https://img.shields.io/badge/WooCommerce-11.3.2-tested-success)](https://woocommerce.com/)
+[![PHP tested: 8.2.37](https://img.shields.io/badge/PHP%20tested-8.2.37-brightgreen)](https://www.php.net/)
+[![WooCommerce tested: 11.3.2](https://img.shields.io/badge/WooCommerce%20tested-11.3.2-brightgreen)](https://woocommerce.com/)
+[![WordPress tested: 7.2](https://img.shields.io/badge/WordPress%20tested-7.2-brightgreen)](https://wordpress.org/)
 [![License GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/LenixNetwork/LNS-WP-WC-RPSF?display_name=tag&label=Latest%20Release)](https://github.com/LenixNetwork/LNS-WP-WC-RPSF/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/LenixNetwork/LNS-WP-WC-RPSF/total?label=Total%20Downloads)](https://github.com/LenixNetwork/LNS-WP-WC-RPSF/releases)
+[![GitHub Stars](https://img.shields.io/github/stars/LenixNetwork/LNS-WP-WC-RPSF?style=flat&label=GitHub%20Stars)](https://github.com/LenixNetwork/LNS-WP-WC-RPSF/stargazers)
 
 ## Product name
 
