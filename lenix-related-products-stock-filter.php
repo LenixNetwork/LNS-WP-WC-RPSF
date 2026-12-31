@@ -6,6 +6,7 @@
  * Author: LENIX Network Solutions
  * Author URI: https://www.lenix.at
  * License: GPL-3.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * Requires Plugins: woocommerce
  * Text Domain: lenix-related-products-stock-filter
  */
